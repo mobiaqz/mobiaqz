@@ -54,16 +54,6 @@ server-side solutions.
 
 ---
 
-## 📫 Connect With Me
-
-<p>
-  <a href="https://github.com/mobiaqz">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
 <div align="center">
 
 ### Thanks for visiting my profile! ⭐
