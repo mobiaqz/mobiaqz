@@ -54,28 +54,6 @@ server-side solutions.
 
 ---
 
-## 🚀 My Projects
-
-### 🏨 Hotel Management System
-- Developed using **Core PHP** and **MySQL**
-- Implemented server-side functionality and database operations.
-
-### 🎬 Movie & TV Series Website
-- Developed using **Laravel Framework**
-- Built as a local web application.
-- Used the MVC architectural pattern.
-
----
-
-## 💼 Experience
-
-**Backend Development Intern — Menoya**
-
-- Internship experience at [Menoya](https://menoya.ir).
-- Gained practical experience in a web development environment.
-
----
-
 ## 📫 Connect With Me
 
 <p>
