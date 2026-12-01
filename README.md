@@ -17,7 +17,6 @@ server-side solutions.
 
 - 🔭 Currently focusing on **Backend Development**
 - 🌱 Learning and improving my skills in **PHP & Laravel**
-- 💼 Internship experience at **menoya.ir**
 - 🗄️ Familiar with database design and **MySQL**
 - 🏗️ Experienced in developing web applications using PHP and Laravel
 - 🎯 Looking for an opportunity to grow as a Backend Developer
